@@ -46,5 +46,6 @@ After configuration, the code is mostly ready to go. Although, the example hook 
 The build system provides two deployment methods, for either: 
 * Consoles running [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere) and some sort of FTP server, such as [sys-ftpd](https://github.com/cathery/sys-ftpd).
 * [Ryujinx](https://github.com/Ryujinx/Ryujinx/).
+
 The settings related to these (such as the console IP or Ryujinx path) are in `config.mk`.
 The build targets `deploy-ftp` or `deploy-ryu` can be used to automatically copy the compiled executable to where it needs to be to apply.
