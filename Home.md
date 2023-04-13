@@ -5,7 +5,7 @@ exlaunch is a framework to inject C/C++ programs into Switch processes and exten
 It's worth noting that decent experience with C++ and reverse engineering very much benefits from getting the most out of this framework.
 An [introduction page](Introduction) is provided to provide a general gist of what you need to know about the library to get started. 
 
-Features:
+## Features:
 * [Hooking of functions](Hooking)
     * [Replacement hooks](Hooking#replacement), which completely replace the original function
     * [Trampoline hooks](Hooking#trampoline), which preserve the orignal function and can be called at any time
